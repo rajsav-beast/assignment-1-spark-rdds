@@ -1,0 +1,97 @@
+26/11/28 10:32:54 WARN Utils: Your hostname, Beasts-MacBook-Air.local resolves to a loopback address: 127.0.0.1; using 192.168.16.195 instead (on interface en0)
+26/11/28 10:32:54 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+26/11/28 10:32:54 INFO SparkContext: Running Spark version 3.5.5
+26/11/28 10:32:54 INFO SparkContext: OS info Mac OS X, 26.6.2, aarch64
+26/11/28 10:32:54 INFO SparkContext: Java version 17.0.21.1
+26/11/28 10:32:54 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/28 10:32:54 INFO ResourceUtils: ==============================================================
+26/11/28 10:32:54 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/11/28 10:32:54 INFO ResourceUtils: ==============================================================
+26/11/28 10:32:54 INFO SparkContext: Submitted application: Student Academic Performance Analysis
+26/11/28 10:32:54 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/11/28 10:32:54 INFO ResourceProfile: Limiting resource is cpu
+26/11/28 10:32:54 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/11/28 10:32:54 INFO SecurityManager: Changing view acls to: rajsavsingh
+26/11/28 10:32:54 INFO SecurityManager: Changing modify acls to: rajsavsingh
+26/11/28 10:32:54 INFO SecurityManager: Changing view acls groups to: 
+26/11/28 10:32:54 INFO SecurityManager: Changing modify acls groups to: 
+26/11/28 10:32:54 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: rajsavsingh; groups with view permissions: EMPTY; users with modify permissions: rajsavsingh; groups with modify permissions: EMPTY
+26/11/28 10:32:54 INFO Utils: Successfully started service 'sparkDriver' on port 59670.
+26/11/28 10:32:54 INFO SparkEnv: Registering MapOutputTracker
+26/11/28 10:32:54 INFO SparkEnv: Registering BlockManagerMaster
+26/11/28 10:32:54 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/11/28 10:32:54 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/11/28 10:32:54 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/11/28 10:32:54 INFO DiskBlockManager: Created local directory at /private/var/folders/sw/r7__svtx0fz_j3xvz7bwr29h0000gn/T/blockmgr-6add4784-b74b-4ecd-bf7b-936a321c5a95
+26/11/28 10:32:54 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/11/28 10:32:54 INFO SparkEnv: Registering OutputCommitCoordinator
+26/11/28 10:32:54 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/11/28 10:32:54 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/11/28 10:32:54 INFO SparkContext: Added JAR file:/Users/rajsavsingh/Downloads/assignment-1/target/scala-2.12/student-academic-performance-rdds_2.12-1.0.0.jar at spark://192.168.16.195:59670/jars/student-academic-performance-rdds_2.12-1.0.0.jar with timestamp 1795842174194
+26/11/28 10:32:54 INFO Executor: Starting executor ID driver on host 192.168.16.195
+26/11/28 10:32:54 INFO Executor: OS info Mac OS X, 26.6.2, aarch64
+26/11/28 10:32:54 INFO Executor: Java version 17.0.21.1
+26/11/28 10:32:54 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/11/28 10:32:54 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@3ebe4ccc for default.
+26/11/28 10:32:54 INFO Executor: Fetching spark://192.168.16.195:59670/jars/student-academic-performance-rdds_2.12-1.0.0.jar with timestamp 1795842174194
+26/11/28 10:32:54 INFO TransportClientFactory: Successfully created connection to /192.168.16.195:59670 after 17 ms (0 ms spent in bootstraps)
+26/11/28 10:32:54 INFO Utils: Fetching spark://192.168.16.195:59670/jars/student-academic-performance-rdds_2.12-1.0.0.jar to /private/var/folders/sw/r7__svtx0fz_j3xvz7bwr29h0000gn/T/spark-77ad9ba9-dee6-4bbf-968c-76819ae3b80e/userFiles-1b86b762-cc84-460a-8253-485e0d87f061/fetchFileTemp16515153738185818921.tmp
+26/11/28 10:32:54 INFO Executor: Adding file:/private/var/folders/sw/r7__svtx0fz_j3xvz7bwr29h0000gn/T/spark-77ad9ba9-dee6-4bbf-968c-76819ae3b80e/userFiles-1b86b762-cc84-460a-8253-485e0d87f061/student-academic-performance-rdds_2.12-1.0.0.jar to class loader default
+26/11/28 10:32:54 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 59672.
+26/11/28 10:32:54 INFO NettyBlockTransferService: Server created on 192.168.16.195:59672
+26/11/28 10:32:54 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/11/28 10:32:54 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 192.168.16.195, 59672, None)
+26/11/28 10:32:54 INFO BlockManagerMasterEndpoint: Registering block manager 192.168.16.195:59672 with 434.4 MiB RAM, BlockManagerId(driver, 192.168.16.195, 59672, None)
+26/11/28 10:32:54 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 192.168.16.195, 59672, None)
+26/11/28 10:32:54 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 192.168.16.195, 59672, None)
+=== Transformation lineage (before actions) ===
+(4) MapPartitionsRDD[1] at filter at StudentAcademicPerformance.scala:47 []
+ |  ParallelCollectionRDD[0] at parallelize at StudentAcademicPerformance.scala:44 []
+The RDDs above are lazy descriptions. The following actions trigger execution.
+
+=== All student records ===
+Student(S001,Aarav Shah,Computer Science,1,88.0)
+Student(S002,Diya Patel,Computer Science,2,74.0)
+Student(S003,Kabir Rao,Mathematics,1,91.0)
+Student(S004,Meera Nair,Physics,3,79.0)
+Student(S005,Arjun Das,Mathematics,2,68.0)
+Student(S006,Isha Mehta,Physics,1,95.0)
+Student(S007,Vivaan Iyer,Computer Science,3,82.0)
+Student(S008,Anaya Sen,Chemistry,2,76.0)
+Student(S009,Reyansh Gill,Chemistry,1,72.0)
+Student(S010,Sara Khan,Mathematics,3,87.0)
+Student(S011,Advik Bose,Physics,2,63.0)
+Student(S012,Myra Reddy,Computer Science,1,90.0)
+
+=== Students scoring more than 75 ===
+Student(S001,Aarav Shah,Computer Science,1,88.0)
+Student(S003,Kabir Rao,Mathematics,1,91.0)
+Student(S004,Meera Nair,Physics,3,79.0)
+Student(S006,Isha Mehta,Physics,1,95.0)
+Student(S007,Vivaan Iyer,Computer Science,3,82.0)
+Student(S008,Anaya Sen,Chemistry,2,76.0)
+Student(S010,Sara Khan,Mathematics,3,87.0)
+Student(S012,Myra Reddy,Computer Science,1,90.0)
+
+=== Student count by department ===
+Chemistry            2
+Computer Science     4
+Mathematics          3
+Physics              3
+
+=== Average marks by department ===
+Chemistry            74.00
+Computer Science     83.50
+Mathematics          82.00
+Physics              79.00
+
+=== Student with the highest marks ===
+Student(S006,Isha Mehta,Physics,1,95.0)
+
+Number of students scoring more than 75: 8
+
+=== Department count lineage ===
+(4) ShuffledRDD[3] at reduceByKey at StudentAcademicPerformance.scala:50 []
+ +-(4) MapPartitionsRDD[2] at map at StudentAcademicPerformance.scala:49 []
+    |  ParallelCollectionRDD[0] at parallelize at StudentAcademicPerformance.scala:44 []
+Inspect the Spark UI (default local URL: http://localhost:4040) while the application is running for the job/stage DAG.
